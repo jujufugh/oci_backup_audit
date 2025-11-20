@@ -1,0 +1,7 @@
+# OCI Audit Log Downloader Dependencies
+
+# Oracle Cloud Infrastructure Python SDK
+oci>=2.112.0
+
+# Optional: For enhanced date parsing
+python-dateutil>=2.8.2
